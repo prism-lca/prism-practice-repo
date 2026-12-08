@@ -109,6 +109,18 @@ add a test framework or a `package.json` unless the issue asks for one.
 Each project lives in its own folder, named in the issue. For a finished
 example of a test-first project, see `test-driven-development-example/diana/`.
 
+## UI work
+
+If this repository has a user interface, read the PRISM design document
+before changing it:
+[`DESIGN.md` in product-graph-editor](https://github.com/prism-lca/product-graph-editor/blob/main/DESIGN.md).
+It is the one source of truth for colors, typography, components and
+layout in every PRISM app. Reuse the shadcn components already in
+`src/components/ui/`, add missing ones with `npx shadcn add <name>`, and
+don't add another component library or invent a new look. If a repository
+needs a rule the design document doesn't cover, change the design document
+in product-graph-editor rather than writing a local one.
+
 ## Teams
 
 | Team | Covers | Main repo |
